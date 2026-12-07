@@ -21,7 +21,7 @@ export default function ContactPage() {
         <div className="card-surface p-6">
           <p className="engraved text-[10px] text-sage">Email support</p>
           <a href={`mailto:${CONTACT_EMAIL}`} className="mt-1 block text-lg text-parchment hover:text-gold">{CONTACT_EMAIL}</a>
-          <p className="mt-2 text-sm text-sage">Order help, delivery, refunds, unused balance, complaints, privacy and account questions. Never send passwords, Steam Guard codes or full card details.</p>
+          <p className="mt-2 text-sm text-sage">Order help, delivery, refunds, unused tokens, complaints, privacy and account questions. Never send passwords, Steam Guard codes or full card details.</p>
         </div>
       </div>
 

@@ -24,7 +24,7 @@ export function AuthShell({
             <li>✦ {VALUES.deliveryPromise}</li>
             <li>✦ Authentic Rust skins</li>
             <li>✦ Visa &amp; Mastercard in EUR, GBP or USD</li>
-            <li>✦ Unused paid balance refundable on request</li>
+            <li>✦ Unused HIGHLAND TOKENS refundable on request</li>
           </ul>
         </div>
       </aside>

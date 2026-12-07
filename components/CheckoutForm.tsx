@@ -7,6 +7,7 @@ import { useCart } from "./providers";
 import { useCurrency } from "./currency-helpers";
 import { PaymentLogos } from "./PaymentLogos";
 import { VALUES } from "@/lib/config";
+import { TOKEN, formatTokens } from "@/lib/tokens";
 
 export function CheckoutForm({
   seller,
@@ -85,7 +86,7 @@ export function CheckoutForm({
           )}
         </section>
 
-        {/* Payment method — funded from your Account Balance */}
+        {/* Payment method — paid in HIGHLAND TOKENS */}
         <section className="card-surface p-5">
           <div className="mb-4 flex items-center justify-between">
             <p className="engraved text-[10px] text-gold">Payment</p>
@@ -93,13 +94,13 @@ export function CheckoutForm({
           </div>
 
           <div className="flex items-center justify-between rounded-md border border-gold/50 bg-gold/5 p-3">
-            <span className="text-sm text-parchment">Account Balance</span>
-            <span className="font-mono text-sm text-gold">{format(balanceMinor)}</span>
+            <span className="text-sm text-parchment">Your {TOKEN.name}</span>
+            <span className="font-mono text-sm text-gold">{formatTokens(balanceMinor)}</span>
           </div>
           {!canUseBalance && (
             <p className="mt-2 text-[12px] text-sage">
-              Balance too low for this order.{" "}
-              <Link href="/dashboard/wallet" className="text-teal hover:underline">Top up your wallet</Link> to continue.
+              You need {formatTokens(totalMinor - balanceMinor)} more for this order.{" "}
+              <Link href="/dashboard/wallet" className="text-teal hover:underline">Buy {TOKEN.name}</Link> to continue.
             </p>
           )}
         </section>
@@ -120,20 +121,20 @@ export function CheckoutForm({
           {cart.lines.map((l) => (
             <li key={l.id} className="flex justify-between gap-2 text-sm">
               <span className="min-w-0 truncate text-sage">{l.name}{l.quantity > 1 ? ` × ${l.quantity}` : ""}</span>
-              <span className="font-mono text-parchment">{format(l.priceMinor * l.quantity)}</span>
+              <span className="font-mono text-parchment">{formatTokens(l.priceMinor * l.quantity)}</span>
             </li>
           ))}
         </ul>
         <dl className="space-y-1.5 border-t border-hairline pt-3 text-sm">
-          <div className="flex justify-between"><dt className="text-sage">Subtotal</dt><dd className="font-mono text-parchment">{format(cart.subtotalMinor)}</dd></div>
-          <div className="flex justify-between"><dt className="text-sage">Service fee</dt><dd className="font-mono text-parchment">{format(VALUES.serviceFeeMinor)}</dd></div>
+          <div className="flex justify-between"><dt className="text-sage">Subtotal</dt><dd className="font-mono text-parchment">{formatTokens(cart.subtotalMinor)}</dd></div>
+          <div className="flex justify-between"><dt className="text-sage">Service fee</dt><dd className="font-mono text-parchment">{formatTokens(VALUES.serviceFeeMinor)}</dd></div>
         </dl>
         <div className="my-3 filigree-divider" />
         <div className="flex items-center justify-between">
           <span className="text-parchment">Total</span>
-          <span className="font-mono text-xl text-gold">{format(totalMinor)}</span>
+          <span className="font-mono text-xl text-gold">{formatTokens(totalMinor)}</span>
         </div>
-        <p className="mt-1 text-[11px] text-sage">Tax is included in the price.</p>
+        <p className="mt-1 text-[11px] text-sage">≈ {format(totalMinor)} · Tax is included in the price.</p>
 
         <label className="mt-5 flex items-start gap-2.5 text-sm text-sage">
           <input type="checkbox" checked={agreed} onChange={(e) => setAgreed(e.target.checked)} className="mt-0.5 accent-[#E8B44A]" />
@@ -154,8 +155,8 @@ export function CheckoutForm({
             : !steamLinked
               ? "Link Steam to continue"
               : !canUseBalance
-                ? "Top up to continue"
-                : `Pay ${format(totalMinor)}`}
+                ? "Buy tokens to continue"
+                : `Pay ${formatTokens(totalMinor)}`}
         </button>
         <p className="mt-3 text-center text-[11px] text-sage">✦ Delivered to Steam via trade offer, normally within a few minutes</p>
       </aside>

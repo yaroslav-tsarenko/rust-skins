@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { z } from "zod";
 import { getCurrentUser } from "@/lib/auth";
 import { topUp } from "@/lib/orders";
-import { toGbpMinor, type CurrencyCode } from "@/lib/currency";
+import { toGbpMinor, formatAmount, type CurrencyCode } from "@/lib/currency";
 
 export const runtime = "nodejs";
 
@@ -27,11 +27,13 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: "Enter a valid amount" }, { status: 400 });
   }
 
-  const gbpMinor = toGbpMinor(parsed.data.amount, parsed.data.currency as CurrencyCode);
-  if (!Number.isFinite(gbpMinor) || gbpMinor <= 0) {
+  // Fiat paid → HIGHLAND TOKENS credited (1 base minor unit = 1 HT).
+  const code = parsed.data.currency as CurrencyCode;
+  const tokens = toGbpMinor(parsed.data.amount, code);
+  if (!Number.isFinite(tokens) || tokens <= 0) {
     return NextResponse.json({ error: "Enter a valid amount" }, { status: 400 });
   }
 
-  const balanceMinor = await topUp(user.id, gbpMinor);
+  const balanceMinor = await topUp(user.id, tokens, formatAmount(parsed.data.amount, code));
   return NextResponse.json({ ok: true, balanceMinor });
 }

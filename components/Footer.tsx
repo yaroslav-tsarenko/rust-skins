@@ -39,7 +39,7 @@ const COLUMNS: { title: string; links: { label: string; href: string }[] }[] = [
       { label: "Refund & Cancellation", href: "/legal/refunds" },
       { label: "Digital Delivery", href: "/legal/delivery" },
       { label: "Payment Policy", href: "/legal/payment" },
-      { label: "Account Balance & Top-Up", href: "/legal/balance" },
+      { label: "HIGHLAND TOKENS", href: "/legal/balance" },
     ],
   },
 ];

@@ -121,7 +121,7 @@ export function buildInvoicePdf(data: InvoiceData): Promise<Buffer> {
       .fontSize(8)
       .font("Helvetica")
       .text(
-        `${VALUES.deliveryPromise}. Refunds and cancellations: ${SITE.url}/legal/refunds. Unused paid balance can be refunded by emailing ${CONTACT_EMAIL}.`,
+        `${VALUES.deliveryPromise}. Refunds and cancellations: ${SITE.url}/legal/refunds. Unused purchased HIGHLAND TOKENS can be refunded by emailing ${CONTACT_EMAIL}.`,
         50,
         doc.y,
         { width: 495 }

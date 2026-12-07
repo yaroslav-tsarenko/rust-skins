@@ -1,4 +1,5 @@
 import "server-only";
+import { formatTokens } from "./tokens";
 import { db, schema, ensureDb } from "./db";
 import { eq, inArray, desc } from "drizzle-orm";
 import { VALUES } from "./config";
@@ -28,7 +29,7 @@ export class SteamNotLinkedError extends Error {
 /** Raised when the wallet cannot cover the order (card fallback disabled for live buys). */
 export class InsufficientBalanceError extends Error {
   constructor() {
-    super("Your wallet balance does not cover this order.");
+    super("Your HIGHLAND TOKENS balance does not cover this order.");
     this.name = "InsufficientBalanceError";
   }
 }
@@ -196,7 +197,8 @@ export async function createOrder(
   };
 }
 
-export async function topUp(userId: number, amountMinor: number) {
+/** Credit purchased HIGHLAND TOKENS (1 base minor unit = 1 HT). */
+export async function topUp(userId: number, amountMinor: number, paid?: string) {
   if (amountMinor <= 0) throw new Error("Invalid amount");
   await ensureDb();
   const [u] = await db.select().from(users).where(eq(users.id, userId)).limit(1);
@@ -209,7 +211,7 @@ export async function topUp(userId: number, amountMinor: number) {
     userId,
     type: "topup",
     amountMinor,
-    description: "Wallet top-up",
+    description: `Purchased ${formatTokens(amountMinor)}${paid ? ` for ${paid}` : ""}`,
   });
   return u.balanceMinor + amountMinor;
 }

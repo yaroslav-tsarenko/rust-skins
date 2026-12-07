@@ -19,7 +19,7 @@ export const FAQ: { q: string; a: string }[] = [
   },
   {
     q: "Can I get a refund?",
-    a: `Yes, in several situations: if an Item was not delivered or was incorrect, under any statutory cancellation right that applies to you, and for unused paid Account Balance at any time. Email ${CONTACT_EMAIL} — see our Refund & Cancellation Policy for details.`,
+    a: `Yes, in several situations: if an Item was not delivered or was incorrect, under any statutory cancellation right that applies to you, and for unused purchased HIGHLAND TOKENS at any time. Email ${CONTACT_EMAIL} — see our Refund & Cancellation Policy for details.`,
   },
   {
     q: "Is there a fee at checkout?",
@@ -27,11 +27,11 @@ export const FAQ: { q: string; a: string }[] = [
   },
   {
     q: "How do I contact support?",
-    a: `Email us at ${CONTACT_EMAIL} with your account email and order or top-up reference. We aim to send an initial reply within ${VALUES.responseTargetBusinessDays} business days.`,
+    a: `Email us at ${CONTACT_EMAIL} with your account email and order or token purchase reference. We aim to send an initial reply within ${VALUES.responseTargetBusinessDays} business days.`,
   },
   {
-    q: "How does the store wallet work?",
-    a: `You can top up your Account Balance and use it to buy skins on rust-skins.com. Balance cannot be transferred to other users. Unused paid balance can be refunded to your original payment method by emailing ${CONTACT_EMAIL} — see our Account Balance & Top-Up Policy.`,
+    q: "What are HIGHLAND TOKENS?",
+    a: `HIGHLAND TOKENS (HT) are the store's internal credit. You buy tokens with a card in EUR, GBP or USD using the calculator in your dashboard (100 HT = $1.00), then spend them on skins — every skin shows its price in tokens. Tokens cannot be withdrawn as cash, exchanged or transferred to other users. Unused purchased tokens can be refunded to your original payment method by emailing ${CONTACT_EMAIL} — see our HIGHLAND TOKENS Policy.`,
   },
   {
     q: "What do the rarity colours mean?",

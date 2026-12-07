@@ -24,9 +24,9 @@ These Terms & Conditions govern your use of **rust-skins.com** and purchases fro
 
 You can contact us at **info@rust-skins.com**.
 
-In these Terms, the **Website** means rust-skins.com; an **Account** means your customer account; an **Item** means a digital Rust skin offered for sale; an **Order** means your request to purchase one or more Items; and **Account Balance** means the purchase credit recorded in your Account following a top-up or an applicable refund.
+In these Terms, the **Website** means rust-skins.com; an **Account** means your customer account; an **Item** means a digital Rust skin offered for sale; an **Order** means your request to purchase one or more Items; and **HIGHLAND TOKENS** (or **Tokens**, symbol **HT**) means the internal store credit recorded in your Account after you buy Tokens or following an applicable refund. Tokens are used only to purchase Items on the Website.
 
-Read these Terms before creating an Account, adding funds or placing an Order. The [Payment Policy](/legal/payment), [Account Balance & Top-Up Policy](/legal/balance), [Digital Delivery Policy](/legal/delivery) and [Refund & Cancellation Policy](/legal/refunds) explain the relevant transaction rules and form part of the applicable agreement. Our [Privacy Policy](/legal/privacy) and [Cookie Policy](/legal/cookies) explain our handling of personal data and similar technologies.
+Read these Terms before creating an Account, buying Tokens or placing an Order. The [Payment Policy](/legal/payment), [HIGHLAND TOKENS Policy](/legal/balance), [Digital Delivery Policy](/legal/delivery) and [Refund & Cancellation Policy](/legal/refunds) explain the relevant transaction rules and form part of the applicable agreement. Our [Privacy Policy](/legal/privacy) and [Cookie Policy](/legal/cookies) explain our handling of personal data and similar technologies.
 
 Nothing in these Terms excludes or limits rights that cannot lawfully be excluded or limited. Mandatory consumer protections take priority over any inconsistent provision.
 
@@ -42,7 +42,7 @@ You need a compatible Steam account and access to Rust to use Items as intended.
 
 You must be at least 18 years old, have legal capacity to enter into a binding contract and be legally permitted to use the service where you live and access it.
 
-We do not provide purchases, Account top-ups or delivery services to customers resident in or accessing the service from:
+We do not provide purchases, Token purchases or delivery services to customers resident in or accessing the service from:
 
 - Afghanistan;
 - Belarus;
@@ -66,7 +66,7 @@ We do not provide purchases, Account top-ups or delivery services to customers r
 
 Services may also be unavailable where a transaction is prohibited by applicable law, sanctions or payment restrictions. You must not misrepresent your location, identity or payment information, or use a VPN, proxy or another method to evade applicable restrictions.
 
-If a restriction prevents us from fulfilling an Order or continuing an Account, we will address pending Orders and unused paid balance under the applicable refund rules, except to the extent a legal prohibition prevents a payment. Being ineligible does not by itself entitle us to confiscate your funds.
+If a restriction prevents us from fulfilling an Order or continuing an Account, we will address pending Orders and unused purchased Tokens under the applicable refund rules, except to the extent a legal prohibition prevents a payment. Being ineligible does not by itself entitle us to confiscate your funds.
 
 ### 4. Accounts and security
 
@@ -90,21 +90,21 @@ If an obvious pricing or listing error affects an Order, we will explain it and 
 
 ### 6. Prices, currencies and payments
 
-Purchases are available in EUR, GBP and USD. We accept Visa and Mastercard. Account Balance may be used in accordance with the options presented at checkout.
+Items are paid for with HIGHLAND TOKENS. Every Item shows its price in Tokens; an approximate EUR, GBP or USD equivalent may be displayed for information. You buy Tokens with Visa or Mastercard in EUR, GBP or USD at the rate shown in the Token calculator before payment (currently 100 HT = USD 1.00, with the EUR and GBP price displayed before you pay).
 
 The total payable, transaction currency and any applicable taxes or Company charges will be disclosed before you authorise payment. Your bank or card issuer may separately apply currency-conversion charges or other charges under your agreement with it.
 
-Payments are handled through third-party payment service providers. A payment may require authentication, authorisation or verification before we can fulfil an Order or make a top-up available. A temporary authorisation may appear before a payment is completed or released.
+Payments are handled through third-party payment service providers. A payment may require authentication, authorisation or verification before we can fulfil an Order or make a Token purchase available. A temporary authorisation may appear before a payment is completed or released.
 
 The involvement of a payment service provider does not transfer our obligations as the seller to that provider. See the [Payment Policy](/legal/payment).
 
-### 7. Account Balance
+### 7. HIGHLAND TOKENS
 
-You may add funds to your Account Balance for purchases on the Website. Balance is purchase credit for this service and cannot be used to pay third parties or transferred between customers. We do not offer a customer-to-customer money-transfer or currency-exchange facility through Account Balance.
+The Website does not hold money for you. When you pay, you buy HIGHLAND TOKENS — an internal store credit used only to purchase Items on the Website. Tokens are not money, e-money, a cryptocurrency or a financial product. They cannot be withdrawn as cash, used to pay third parties, exchanged for another currency or transferred between customers.
 
-Unused paid balance may be refunded by emailing **info@rust-skins.com**. This is a refund of unused top-up funds, rather than a payout from selling Items. We may verify the Account, original payment and refundable amount before processing the request.
+Unused purchased Tokens may be refunded by emailing **info@rust-skins.com**. The refund is the amount you actually paid for the unused Tokens, rather than a payout from selling Items. We may verify the Account, original payment and refundable amount before processing the request.
 
-Refunds are normally returned to the original payment method. We do not require you to buy an Item to recover unused paid balance. Inactivity or Account closure does not by itself extinguish your right to request a refund. Full rules appear in the [Account Balance & Top-Up Policy](/legal/balance).
+Refunds are normally returned to the original payment method. We do not require you to buy an Item to recover unused purchased Tokens. Inactivity or Account closure does not by itself extinguish your right to request a refund. Full rules appear in the [HIGHLAND TOKENS Policy](/legal/balance).
 
 ### 8. Digital delivery
 
@@ -120,13 +120,13 @@ If delivery has not completed within 24 hours, contact **info@rust-skins.com** w
 
 If applicable law gives you a cooling-off right for a distance contract, you may exercise it within the applicable period, generally 14 calendar days from contract conclusion for digital content or services, subject to the relevant statutory conditions and exceptions.
 
-Where the digital-content exception applies, supply during that period will begin only after your prior express consent and acknowledgement that you will lose the cooling-off right when supply begins. We will provide the required confirmation. Acceptance of these Terms or a balance top-up alone does not provide that separate consent and acknowledgement.
+Where the digital-content exception applies, supply during that period will begin only after your prior express consent and acknowledgement that you will lose the cooling-off right when supply begins. We will provide the required confirmation. Acceptance of these Terms or a balance Token purchase alone does not provide that separate consent and acknowledgement.
 
 Loss of a cooling-off right does not remove remedies for non-delivery, an incorrect Item, content not conforming to the contract or other matters protected by law.
 
 Outside applicable legal rights and the refund situations described in our policies, we do not offer a voluntary return merely because you change your mind after an Item has been correctly delivered. Market-price changes alone are not grounds for a refund.
 
-Unused paid Account Balance remains refundable under section 7. See the [Refund & Cancellation Policy](/legal/refunds) for the request procedure, refund timing and optional cancellation form.
+Unused purchased HIGHLAND TOKENS remain refundable under section 7. See the [Refund & Cancellation Policy](/legal/refunds) for the request procedure, refund timing and optional cancellation form.
 
 ### 10. Acceptable use and transaction checks
 
@@ -144,11 +144,11 @@ We may carry out proportionate checks and request information reasonably necessa
 
 ### 11. Suspension, closure and outstanding amounts
 
-We may restrict an Account, top-up, Order or delivery where reasonably necessary to address a material breach, suspected unauthorised activity, security risk, legal restriction or a legitimate payment investigation. Measures will be proportionate to the issue and reviewed when relevant information becomes available.
+We may restrict an Account, Token purchase, Order or delivery where reasonably necessary to address a material breach, suspected unauthorised activity, security risk, legal restriction or a legitimate payment investigation. Measures will be proportionate to the issue and reviewed when relevant information becomes available.
 
 Where reasonably possible and lawful, we will tell you the reason and how to contact us to resolve the matter. Urgent security or legal action may require a restriction before notice.
 
-You may request Account closure at **info@rust-skins.com**. Pending Orders, refunds and unused paid balance will be settled as appropriate. We may retain records needed for legal obligations, claims and legitimate fraud prevention under the Privacy Policy. We will not automatically forfeit unused paid balance as a penalty for suspension or closure.
+You may request Account closure at **info@rust-skins.com**. Pending Orders, refunds and unused purchased Tokens will be settled as appropriate. We may retain records needed for legal obligations, claims and legitimate fraud prevention under the Privacy Policy. We will not automatically forfeit unused purchased Tokens as a penalty for suspension or closure.
 
 ### 12. Third-party platforms and intellectual property
 
@@ -166,7 +166,7 @@ We are responsible for loss or damage that is a foreseeable result of our breach
 
 For consumers, we do not exclude or restrict statutory rights relating to digital content or services. Nothing limits liability for fraud, fraudulent misrepresentation, death or personal injury caused by negligence, or any other liability that cannot lawfully be limited.
 
-If you use the service for business purposes, then, to the extent permitted by law and subject to the preceding paragraph, we are not liable for loss of business profits, business opportunity or business goodwill. Our liability for a business customer's claim is limited to the amount paid for the affected transaction. This limit does not permit retention of any separate unused paid balance or refund otherwise due.
+If you use the service for business purposes, then, to the extent permitted by law and subject to the preceding paragraph, we are not liable for loss of business profits, business opportunity or business goodwill. Our liability for a business customer's claim is limited to the amount paid for the affected transaction. This limit does not permit retention of any separate unused purchased Tokens or refund otherwise due.
 
 ### 14. Complaints and payment disputes
 
@@ -178,7 +178,7 @@ You may ask us to review a decision by replying with any additional information.
 
 We may update these Terms to reflect changes to the service, law or security requirements. We will publish the revised version and update its date. Material changes affecting ongoing Account use will be notified reasonably in advance where practicable and required.
 
-An update does not retrospectively change an accepted Order or remove accrued rights, including the right to recover unused paid balance. If a change requires fresh agreement, we will obtain it before applying it. You may stop using the service and request closure and any refund due.
+An update does not retrospectively change an accepted Order or remove accrued rights, including the right to recover unused purchased Tokens. If a change requires fresh agreement, we will obtain it before applying it. You may stop using the service and request closure and any refund due.
 
 ### 16. Governing law and general provisions
 
@@ -217,7 +217,7 @@ The information involved depends on how you use the service and the information 
 
 - **Account and contact information:** your email address, account identifier, login information and contact details you provide. Name, date of birth, country, telephone number or billing address may also be required for eligibility, payment or transaction verification, depending on the relevant form and transaction.
 - **Steam and delivery information:** your Steam identifier, profile information made available to us, Steam Trade URL, destination account and relevant trade references, statuses and Item-transfer records.
-- **Orders and Account Balance:** Items ordered, amounts, currency, top-ups, balance adjustments, refund requests, payment references and transaction history.
+- **Orders and HIGHLAND TOKENS:** Items ordered, amounts, currency, Token purchases, balance adjustments, refund requests, payment references and transaction history.
 - **Payment-related information:** payment status, authorisation or authentication results and transaction details returned by payment service providers. Depending on the integration, this may include limited card-identification information, such as card network and masked digits, rather than full card credentials.
 - **Technical and security information:** IP address, browser and device information, request timestamps, sign-in activity, error records and information reasonably needed to identify misuse or investigate a transaction.
 - **Communications:** messages, attachments and information you provide when requesting support, a refund, Account closure or the exercise of a privacy right.
@@ -232,7 +232,7 @@ Where the UK GDPR or EU GDPR applies, we rely on the following bases as appropri
 
 | Purpose | Information involved | Legal basis |
 | --- | --- | --- |
-| Create and administer your Account; handle top-ups, Orders, delivery and refunds | Account, contact, Steam, payment and transaction information | Taking steps at your request before a contract and performing the contract |
+| Create and administer your Account; handle Token purchases, Orders, delivery and refunds | Account, contact, Steam, payment and transaction information | Taking steps at your request before a contract and performing the contract |
 | Provide transactional messages and customer support | Contact, transaction and communication information | Contract performance; legitimate interests in resolving enquiries and keeping service records where the activity falls outside the contract |
 | Protect Accounts, prevent fraud, investigate disputes and enforce reasonable service restrictions | Account, technical, verification and transaction information | Legitimate interests in protecting customers, the Company and the service; legal obligations where a specific rule applies |
 | Maintain accounting records and respond to lawful regulatory or authority requests | Relevant identity, payment, transaction and communication information | Compliance with legal obligations |
@@ -247,7 +247,7 @@ We do not treat acceptance of our Terms as consent to all processing. Where cons
 
 Some information is necessary to create an Account, accept a payment, establish eligibility or deliver an Item. If you do not provide information reasonably needed for one of those purposes, we may be unable to provide the relevant function or complete the transaction. We will identify required information in the relevant form or request.
 
-You may decline optional information requests. A refusal to provide optional information does not remove your rights concerning an existing Order or unused paid balance.
+You may decline optional information requests. A refusal to provide optional information does not remove your rights concerning an existing Order or unused purchased Tokens.
 
 ### 5. Who receives information
 
@@ -276,7 +276,7 @@ You may contact **info@rust-skins.com** for information about safeguards relevan
 We retain personal data only for as long as reasonably necessary for its purpose, including applicable legal, accounting, security and claims requirements. Retention depends on the record category:
 
 - **Account information** is kept while needed to administer the Account and, after closure, to settle outstanding matters and retain records lawfully required.
-- **Order, top-up, payment, refund and accounting records** are retained for the applicable legal recordkeeping period and for any relevant payment dispute or legal claim.
+- **Order, Token purchase, payment, refund and accounting records** are retained for the applicable legal recordkeeping period and for any relevant payment dispute or legal claim.
 - **Trade and delivery records** are retained as needed to evidence fulfilment, provide support and resolve related disputes.
 - **Support correspondence** is retained according to the nature of the enquiry, follow-up needs and any related claim or transaction.
 - **Security logs and verification material** are retained for a period proportionate to the security or verification purpose, any continuing investigation and any applicable legal obligation. Documents are not kept merely because they might be useful indefinitely.
@@ -384,11 +384,11 @@ Dept 7014, 196 High Road, Wood Green, London, United Kingdom, N22 8HH
     body: `
 ### 1. Scope and seller
 
-This Policy applies to purchases and Account top-ups on **rust-skins.com**, operated by **BETTERB LTD**, company number **17406491**, of **Dept 7014, 196 High Road, Wood Green, London, United Kingdom, N22 8HH**.
+This Policy applies to purchases and Token purchases on **rust-skins.com**, operated by **BETTERB LTD**, company number **17406491**, of **Dept 7014, 196 High Road, Wood Green, London, United Kingdom, N22 8HH**.
 
-Refund and cancellation requests should be sent to **info@rust-skins.com**. This Policy supplements our [Terms & Conditions](/legal/terms), [Digital Delivery Policy](/legal/delivery) and [Account Balance & Top-Up Policy](/legal/balance).
+Refund and cancellation requests should be sent to **info@rust-skins.com**. This Policy supplements our [Terms & Conditions](/legal/terms), [Digital Delivery Policy](/legal/delivery) and [HIGHLAND TOKENS Policy](/legal/balance).
 
-Nothing in this Policy removes a mandatory consumer right or limits the time allowed by law to bring a claim. Different rules apply to cancelling a digital-content purchase, a problem with delivery and a refund of unused paid balance.
+Nothing in this Policy removes a mandatory consumer right or limits the time allowed by law to bring a claim. Different rules apply to cancelling a digital-content purchase, a problem with delivery and a refund of unused purchased Tokens.
 
 ### 2. Statutory cancellation rights
 
@@ -400,7 +400,7 @@ To exercise an applicable right, send a clear statement that you wish to cancel 
 
 Where the statutory digital-content exception applies, we may start supply during the cooling-off period only after obtaining your prior express consent and acknowledgement that you will lose the cooling-off right when supply begins, together with the confirmation required by law.
 
-An ordinary acceptance of the Terms, payment authorisation or Account top-up alone does not satisfy this separate requirement. If the legal conditions for loss of the right have not been met, we will not rely on the digital-content exception to reject a valid cancellation.
+An ordinary acceptance of the Terms, payment authorisation or Token purchase alone does not satisfy this separate requirement. If the legal conditions for loss of the right have not been met, we will not rely on the digital-content exception to reject a valid cancellation.
 
 Loss of a cooling-off right does not remove remedies for missing delivery, an incorrect Item or content that does not conform to the contract.
 
@@ -426,13 +426,13 @@ For partial delivery, a refund will normally cover the affected portion of the O
 
 If an Item must be transferred back as part of a lawful remedy, use only instructions confirmed through **info@rust-skins.com** and verify the destination. Do not send an Item to an unverified account. Any return arrangement must be compatible with platform restrictions and your statutory rights.
 
-### 6. Unused paid Account Balance
+### 6. Unused purchased HIGHLAND TOKENS
 
-You may request a refund of unused paid Account Balance by emailing **info@rust-skins.com**. This voluntary refund facility is not limited to 14 days after top-up.
+You may request a refund of unused purchased HIGHLAND TOKENS by emailing **info@rust-skins.com**. This voluntary refund facility is not limited to 14 days after Token purchase.
 
 The refundable amount is the unused portion of money actually paid and credited to your Account, taking into account completed purchases, settled refunds and genuine payment reversals. An amount committed to a pending Order must first be reconciled with that Order; you are not required to make a further purchase to recover unused funds.
 
-We may reasonably verify Account control, the original payment and the amount available. A partial use of a top-up does not by itself make the remaining paid balance non-refundable. Inactivity, suspension or Account closure does not by itself cancel the right to a refund.
+We may reasonably verify Account control, the original payment and the amount available. A partial use of a Token purchase does not by itself make the remaining purchased Tokens non-refundable. Inactivity, suspension or Account closure does not by itself cancel the right to a refund.
 
 If a legal prohibition or a genuine unresolved payment dispute prevents immediate repayment, we will explain the position to the extent lawful and resolve the restriction as reasonably possible. Checks will not be used to override a mandatory deadline without a lawful basis.
 
@@ -447,9 +447,9 @@ An Item's later market-price movement, a change in your cosmetic preference or a
 Email **info@rust-skins.com** with:
 
 - the email associated with your Account;
-- your Order or top-up reference and approximate transaction date;
+- your Order or Token purchase reference and approximate transaction date;
 - the amount and currency involved;
-- a short description of the issue or a statement that you want unused balance refunded; and
+- a short description of the issue or a statement that you want unused Tokens refunded; and
 - any relevant trade reference or supporting screenshot.
 
 You do not need to give a reason when exercising a statutory no-reason cancellation right. Do not email full card numbers, card security codes, passwords or Steam Guard codes. We will explain any proportionate verification that is needed.
@@ -458,7 +458,7 @@ Our target is to provide an initial response within **five business days**. A bu
 
 ### 9. Refund method and timing
 
-Refunds are normally made to the original payment method in the currency of the original transaction. If an Order was paid from Account Balance, its reversal normally restores that balance; any unused paid balance may then be refunded to its originating payment method under section 6. A refund payable by law to an original payment method will not be replaced with store credit without your agreement where such agreement is legally required.
+Refunds are normally made to the original payment method in the currency of the original transaction. If an Order was paid with HIGHLAND TOKENS, its reversal normally restores those Tokens to your Account; any unused purchased Tokens may then be refunded to their originating payment method under section 6. A refund payable by law to an original payment method will not be replaced with store credit without your agreement where such agreement is legally required.
 
 If the original method cannot receive the refund, we will work with you and the payment service provider to arrange a lawful alternative after appropriate verification. We will not direct a refund to an unrelated third party.
 
@@ -542,7 +542,7 @@ We may fulfil an Order in more than one trade offer where necessary. Each part m
 
 Delivery is completed when the relevant Steam trade is successfully accepted and the ordered Item is transferred to the Steam inventory specified for that Order.
 
-An Order confirmation, payment receipt, top-up credit, internal status or unaccepted trade offer alone is not proof of completed delivery. Relevant Steam trade references and transfer records may be used to investigate a delivery question, together with any other reliable evidence.
+An Order confirmation, payment receipt, Token credit, internal status or unaccepted trade offer alone is not proof of completed delivery. Relevant Steam trade references and transfer records may be used to investigate a delivery question, together with any other reliable evidence.
 
 After transfer, use and any further movement of the Item are subject to Steam and Rust rules. We do not guarantee that an Item can be resold or traded again at a particular time or price. An inability to trade an Item onwards is not the same as non-delivery, but it does not excuse an undisclosed restriction where the contractual description or applicable law required disclosure.
 
@@ -577,21 +577,21 @@ Delivery enquiries: **info@rust-skins.com**
     body: `
 ### 1. Seller and scope
 
-This Policy explains payments for Orders and Account top-ups on **rust-skins.com**, operated by **BETTERB LTD**, company number **17406491**, of **Dept 7014, 196 High Road, Wood Green, London, United Kingdom, N22 8HH**.
+This Policy explains payments for Orders and Token purchases on **rust-skins.com**, operated by **BETTERB LTD**, company number **17406491**, of **Dept 7014, 196 High Road, Wood Green, London, United Kingdom, N22 8HH**.
 
 Your seller is BETTERB LTD. For payment questions, contact **info@rust-skins.com**. This Policy forms part of our [Terms & Conditions](/legal/terms).
 
 ### 2. Accepted payment methods and currencies
 
-We accept **Visa and Mastercard**. You can make purchases in **EUR, GBP or USD**. Payment options available for the particular transaction are displayed before payment. You may also use available Account Balance where offered at checkout.
+We accept **Visa and Mastercard**. You can buy **HIGHLAND TOKENS** with a card payment in **EUR, GBP or USD**; Items are then paid for with Tokens at checkout. The card amount and the number of Tokens you will receive are displayed in the Token calculator before payment.
 
 Check the transaction currency before authorising payment. If it differs from your card account currency, your card issuer or bank may convert the amount and apply its own exchange rate or charges. Those charges are governed by your agreement with that institution.
 
-Where a balance currency or conversion is relevant, its treatment must be shown before you confirm the transaction. Selecting a display currency does not authorise an undisclosed conversion of an existing balance.
+Tokens are not held in any currency, so selecting a display currency never converts or changes the number of Tokens in your Account.
 
 ### 3. Prices, taxes and charges
 
-The amount payable, currency and any applicable taxes or Company charges are disclosed before you place the Order or confirm the top-up. Check the final total before paying.
+The amount payable, currency and any applicable taxes or Company charges are disclosed before you place the Order or confirm the Token purchase. Check the final total before paying.
 
 We will not add an undisclosed Company charge after you authorise the transaction. A bank or card issuer may separately apply charges outside our control. If a charge or amount is unclear, contact us before proceeding.
 
@@ -601,45 +601,45 @@ Payments are handled through third-party payment service providers. A provider, 
 
 You must use a payment method you are authorised to use and provide accurate billing and transaction information. Do not email full card numbers, card security codes or authentication credentials to us.
 
-A payment may be approved, declined, pending, reversed or subject to a temporary authorisation. A reserved amount is not necessarily a completed charge. Delivery or availability of a top-up can depend on confirmation of the payment and completion of necessary checks.
+A payment may be approved, declined, pending, reversed or subject to a temporary authorisation. A reserved amount is not necessarily a completed charge. Delivery or availability of a Token purchase can depend on confirmation of the payment and completion of necessary checks.
 
-Using an external payment service does not remove our responsibility as seller for an Order, a refund due or accurate Account Balance records. Independent providers may have their own terms and privacy notices for their processing activities.
+Using an external payment service does not remove our responsibility as seller for an Order, a refund due or accurate HIGHLAND TOKENS records. Independent providers may have their own terms and privacy notices for their processing activities.
 
 ### 5. Declined, pending or duplicated transactions
 
 If payment is declined, check the details and contact your card issuer where appropriate. Avoid repeated attempts while the result is unclear, as multiple authorisations may appear.
 
-If you appear to have been charged but an Order or top-up is not recorded, email **info@rust-skins.com** with the transaction date, amount, currency and reference. We will reconcile the payment with the relevant provider. We do not require disclosure of full card details to trace a payment.
+If you appear to have been charged but an Order or Token purchase is not recorded, email **info@rust-skins.com** with the transaction date, amount, currency and reference. We will reconcile the payment with the relevant provider. We do not require disclosure of full card details to trace a payment.
 
 Confirmed duplicate charges or amounts taken for an Order we cannot accept or supply will be corrected or refunded as appropriate. Release of a temporary authorisation is controlled by the relevant provider and card issuer, and differs from refunding a settled charge.
 
-### 6. Account top-ups
+### 6. Buying HIGHLAND TOKENS
 
-A top-up adds purchase credit to your Account after the relevant payment is confirmed. It does not itself purchase a particular Item, guarantee stock, reserve a price or establish delivery of digital content.
+A Token purchase adds HIGHLAND TOKENS to your Account after the relevant payment is confirmed. It does not itself purchase a particular Item, guarantee stock, reserve a price or establish delivery of digital content.
 
-Unused paid balance may be refunded by emailing **info@rust-skins.com**. The detailed rules appear in the [Account Balance & Top-Up Policy](/legal/balance). We do not provide seller payouts or peer-to-peer transfers through this function.
+Unused purchased Tokens may be refunded by emailing **info@rust-skins.com**. The detailed rules appear in the [HIGHLAND TOKENS Policy](/legal/balance). We do not provide seller payouts or peer-to-peer transfers through this function.
 
-An Order or top-up authorises the amount and payment identified at confirmation. It does not by itself authorise a subscription or recurring debit.
+An Order or Token purchase authorises the amount and payment identified at confirmation. It does not by itself authorise a subscription or recurring debit.
 
 ### 7. Verification, limits and unavailable transactions
 
-We or an involved payment institution may request proportionate information to verify eligibility, payment authorisation or a refund. An Order or top-up may be paused or declined where necessary checks fail, information is materially inconsistent or the transaction is restricted by law or the applicable service rules.
+We or an involved payment institution may request proportionate information to verify eligibility, payment authorisation or a refund. An Order or Token purchase may be paused or declined where necessary checks fail, information is materially inconsistent or the transaction is restricted by law or the applicable service rules.
 
 Any transaction limit applicable to your payment should be shown or explained before payment where practicable. We do not impose an undisclosed forfeiture or penalty merely because a payment requires review.
 
-Payments and top-ups are unavailable to customers in the restricted countries identified in our Terms and where other applicable restrictions prevent the transaction. We do not guarantee that a card will be accepted solely because its network is listed here.
+Payments and Token purchases are unavailable to customers in the restricted countries identified in our Terms and where other applicable restrictions prevent the transaction. We do not guarantee that a card will be accepted solely because its network is listed here.
 
 ### 8. Refunds and payment disputes
 
 Refunds are governed by the [Refund & Cancellation Policy](/legal/refunds). They normally return to the original payment method in the original transaction currency. Card-issuer posting times may differ from the time we submit the refund instruction.
 
-For an Order paid from Account Balance, the reversed amount normally returns to that balance, with unused paid balance refundable to its originating payment method under the relevant policy. This does not override a statutory requirement concerning the refund method.
+For an Order paid with HIGHLAND TOKENS, the reversed amount normally returns to your Account as Tokens, with unused purchased Tokens refundable to its originating payment method under the relevant policy. This does not override a statutory requirement concerning the refund method.
 
 Contact us promptly if you suspect an unauthorised charge or payment error. You may also contact your bank or card issuer and use any available statutory or card-scheme process. We do not require a waiver of those rights. Where a refund or reversal already resolves the same amount, records will be reconciled to prevent duplicate recovery.
 
 ### 9. Records and contact
 
-Keep the payment confirmation and Order or top-up reference so a transaction can be identified. Payment data is handled as described in our [Privacy Policy](/legal/privacy).
+Keep the payment confirmation and Order or Token purchase reference so a transaction can be identified. Payment data is handled as described in our [Privacy Policy](/legal/privacy).
 
 **BETTERB LTD**, company number **17406491**  
 Dept 7014, 196 High Road, Wood Green, London, United Kingdom, N22 8HH  
@@ -647,42 +647,42 @@ Payment enquiries: **info@rust-skins.com**
 `,
   },
   balance: {
-    title: "Account Balance & Top-Up Policy",
-    updated: "25 October 2026",
+    title: "HIGHLAND TOKENS Policy",
+    updated: "7 December 2026",
     body: `
-### 1. About Account Balance
+### 1. About HIGHLAND TOKENS
 
-This Policy explains the purchase credit recorded in your Account on **rust-skins.com**, operated by **BETTERB LTD**, company number **17406491**, of **Dept 7014, 196 High Road, Wood Green, London, United Kingdom, N22 8HH**.
+This Policy explains HIGHLAND TOKENS (**Tokens**, symbol **HT**), the internal store credit recorded in your Account on **rust-skins.com**, operated by **BETTERB LTD**, company number **17406491**, of **Dept 7014, 196 High Road, Wood Green, London, United Kingdom, N22 8HH**.
 
-**Account Balance** is credit for purchasing Items from our store. **Paid balance** is the portion attributable to actual payments you made, including an amount restored after cancellation of a purchase originally funded by those payments.
+We do not hold money for customers. When you pay, you buy Tokens, and Tokens are what your Account holds and what you spend on Items. Every Item has a price in Tokens. Tokens are not money, e-money, a cryptocurrency or a financial product and have no value outside this store. **Purchased Tokens** are Tokens attributable to actual payments you made, including Tokens restored after cancellation of a purchase originally funded by those payments.
 
-This Policy forms part of our [Terms & Conditions](/legal/terms). Top-up payments are also governed by the [Payment Policy](/legal/payment), and refunds by the [Refund & Cancellation Policy](/legal/refunds).
+This Policy forms part of our [Terms & Conditions](/legal/terms). Token purchase payments are also governed by the [Payment Policy](/legal/payment), and refunds by the [Refund & Cancellation Policy](/legal/refunds).
 
-### 2. Eligibility and adding funds
+### 2. Eligibility and buying Tokens
 
-You must be at least 18, legally able to enter into the contract and eligible under the country and other restrictions in the Terms. Top-ups must be made using an authorised payment method and accurate information.
+You must be at least 18, legally able to enter into the contract and eligible under the country and other restrictions in the Terms. Tokens must be bought using an authorised payment method and accurate information.
 
-The amount, currency and any applicable charge are displayed before you authorise a top-up. Payment confirmation and relevant checks may be needed before the credit is available. If a completed payment is not reflected correctly, contact **info@rust-skins.com** with the transaction reference, amount, currency and date.
+The card amount, its currency, any applicable charge and the number of Tokens you will receive are displayed in the Token calculator before you authorise payment. The current rate is **100 HT = USD 1.00**; the EUR and GBP price is shown before payment. Payment confirmation and relevant checks may be needed before the Tokens are available. If a completed payment is not reflected correctly, contact **info@rust-skins.com** with the transaction reference, amount, currency and date.
 
-A top-up does not reserve an Item or a price. Do not add more than you intend to use for purchases. You are not required to spend an unused top-up to qualify for a refund.
+Buying Tokens does not reserve an Item or a price. Do not buy more Tokens than you intend to use for purchases. You are not required to spend unused Tokens to qualify for a refund.
 
-### 3. Using balance
+### 3. Using Tokens
 
-Available balance may be used towards eligible Orders through the payment options shown at checkout. It is reduced by the amount applied to the purchase. An amount allocated to an uncompleted Order must be reconciled before it is treated as freely available for another purchase or refund.
+Available Tokens are used to pay for eligible Orders at checkout. Your Token balance is reduced by the Token price of the purchase. An amount allocated to an uncompleted Order must be reconciled before it is treated as freely available for another purchase or refund.
 
-Check the currency and any disclosed conversion before confirming a purchase. A change in display currency does not itself permit an undisclosed conversion or deduction.
+Any EUR, GBP or USD amount shown next to a Token price is an approximate equivalent for information only. A change in display currency never changes the number of Tokens in your Account.
 
-Account Balance is for purchases from this store. It cannot be sold or transferred between customer Accounts, used to pay third parties or used as a customer-to-customer transfer facility. It does not earn interest. We do not accept customer Items for sale proceeds through this balance function.
+Tokens are for purchases from this store. They cannot be sold, withdrawn as cash, exchanged for another currency, transferred between customer Accounts, used to pay third parties or used as a customer-to-customer transfer facility. They do not earn interest. We do not accept customer Items for sale proceeds in Tokens.
 
-### 4. Refunding unused paid balance
+### 4. Refunding unused purchased Tokens
 
-You may request a refund of unused paid balance by emailing **info@rust-skins.com**. There is no contractual requirement to request this voluntary refund within 14 days of top-up. Any separate statutory cancellation right remains available on its own terms.
+You may request a refund of unused purchased Tokens by emailing **info@rust-skins.com**. The refund is the amount you actually paid for those Tokens. There is no contractual requirement to request this voluntary refund within 14 days of purchase. Any separate statutory cancellation right remains available on its own terms.
 
-Include your Account email, the amount you want refunded, its currency and the relevant top-up reference or approximate date. If the balance comes from more than one payment, we may need to allocate the refund between those original payments.
+Include your Account email, the number of Tokens you want refunded and the relevant Token purchase reference or approximate date. If your Tokens come from more than one payment, we may need to allocate the refund between those original payments.
 
-The refundable amount cannot exceed the attributable unused amount actually paid, after accounting for completed purchases, previously settled refunds and genuine reversals. Using part of a top-up does not make the rest non-refundable.
+The refundable amount cannot exceed the attributable unused amount actually paid, after accounting for completed purchases, previously settled refunds and genuine reversals. Using part of a Token purchase does not make the rest non-refundable.
 
-Before payment, we may reasonably verify control of the Account and original payment and reconcile pending Orders. We will not require you to disclose full card credentials or passwords by email, make another top-up or buy an Item to release a legitimate refund.
+Before payment, we may reasonably verify control of the Account and original payment and reconcile pending Orders. We will not require you to disclose full card credentials or passwords by email, buy more Tokens or buy an Item to release a legitimate refund.
 
 ### 5. Refund destination and timing
 
@@ -694,27 +694,27 @@ The card issuer or payment institution determines when a submitted refund appear
 
 ### 6. Corrections and payment reversals
 
-We may correct a clearly evidenced balance error, duplicate credit, failed payment or settled payment reversal. We will explain a material correction and the transaction to which it relates unless a legal or security restriction prevents disclosure.
+We may correct a clearly evidenced Token balance error, duplicate credit, failed payment or settled payment reversal. We will explain a material correction and the transaction to which it relates unless a legal or security restriction prevents disclosure.
 
 If a payment reversal affects credit already used for an Order, we will reconcile the records and contact you about any genuine outstanding issue. We will not impose an arbitrary penalty or deduct an unrelated amount. Your right to dispute the correction remains available.
 
 ### 7. Inactivity, restriction and closure
 
-Inactivity does not by itself remove the right to request a refund of unused paid balance. If we suspend or close an Account, we will address remaining balance and pending Orders rather than automatically forfeit the funds.
+Inactivity does not by itself remove the right to request a refund of unused purchased Tokens. If we suspend or close an Account, we will address remaining Tokens and pending Orders rather than automatically forfeit them.
 
 A refund may be temporarily affected by a genuine payment dispute, proportionate verification or a legal prohibition. We will explain the position as far as lawful and seek to resolve it. Restrictions must not be used to retain money indefinitely without a lawful basis.
 
-You can request Account closure and a refund of unused paid balance in the same email to **info@rust-skins.com**. Records needed for lawful accounting, security or claims purposes may be retained under the Privacy Policy after the Account closes.
+You can request Account closure and a refund of unused purchased Tokens in the same email to **info@rust-skins.com**. Records needed for lawful accounting, security or claims purposes may be retained under the Privacy Policy after the Account closes.
 
 ### 8. Complaints, changes and contact
 
-If you disagree with a balance adjustment or refund decision, email **info@rust-skins.com** with the relevant records and request a review. This does not prevent a complaint to your bank, a regulator or an available court or dispute-resolution body.
+If you disagree with a Token balance adjustment or refund decision, email **info@rust-skins.com** with the relevant records and request a review. This does not prevent a complaint to your bank, a regulator or an available court or dispute-resolution body.
 
-Changes to this Policy will be dated and notified where required. They do not retrospectively remove accrued refund rights or authorise new charges against existing paid balance.
+Changes to this Policy will be dated and notified where required. They do not retrospectively remove accrued refund rights or authorise new charges against existing purchased Tokens.
 
 **BETTERB LTD**, company number **17406491**  
 Dept 7014, 196 High Road, Wood Green, London, United Kingdom, N22 8HH  
-Account Balance and top-up enquiries: **info@rust-skins.com**
+HIGHLAND TOKENS enquiries: **info@rust-skins.com**
 `,
   },
 };

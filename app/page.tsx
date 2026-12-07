@@ -188,7 +188,7 @@ export default async function HomePage() {
             { t: "Steam delivery", d: `Sent by Steam trade offer, ${VALUES.deliveryEstimate} after payment is confirmed.`, icon: "M13 2 3 14h7l-1 8 10-12h-7l1-8Z" },
             { t: "Authentic skins", d: "Real Rust skins, delivered by trade offer.", icon: "M12 2 4 6v6c0 5 3.4 8 8 10 4.6-2 8-5 8-10V6l-8-4Z" },
             { t: "Card payments", d: "Visa & Mastercard in EUR, GBP or USD.", icon: "M2 7h20v10H2zM2 11h20" },
-            { t: "Refundable balance", d: "Unused paid balance can be refunded on request.", icon: "M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 6v5l3 2" },
+            { t: "HIGHLAND TOKENS", d: "Buy tokens, spend them on skins. Unused tokens are refundable.", icon: "M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 6v5l3 2" },
           ].map((b) => (
             <div key={b.t} className="card-surface hover-lift group p-5">
               <span className="mb-3 grid h-10 w-10 place-items-center rounded-lg bg-gold/10 text-gold transition-transform duration-300 group-hover:scale-110 group-hover:animate-glow-pulse">
